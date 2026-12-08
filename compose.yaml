@@ -1,0 +1,13 @@
+services:
+  hello-world:
+    build: .
+    container_name: docker-hello-world
+    ports:
+      - "8080:80"
+    environment:
+      DB_NAME: test
+    volumes:
+      - db_data:/data
+
+volumes:
+  db_data:
